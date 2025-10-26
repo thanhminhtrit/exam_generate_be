@@ -1,0 +1,15 @@
+package com.sba301.exam_generate.reporitory;
+
+import com.sba301.exam_generate.entity.AppUser;
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.data.repository.CrudRepository;
+import org.springframework.stereotype.Repository;
+
+import java.util.Optional;
+import java.util.UUID;
+
+@Repository
+public interface AppUserRepository extends JpaRepository<AppUser, UUID> {
+    Optional<AppUser> findByEmail(String email);
+    boolean existsByEmail(String email);
+}

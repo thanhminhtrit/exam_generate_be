@@ -1,0 +1,22 @@
+spring:
+  application:
+    name: exam_generate
+  datasource:
+    driver-class-name: org.postgresql.Driver
+    url: jdbc:postgresql://localhost:5440/postgres?currentSchema=test_generate&options=-c%20TimeZone=Asia/Ho_Chi_Minh
+    username: admin
+    password: se184190
+  jpa:
+    properties:
+      hibernate:
+        ddl-auto: none
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+        default_schema: test_generate
+        jdbc:
+          time_zone: UTC
+server:
+  port: 8080
+
+jwt:
+  secret: SaP7ZI/7gtXgHkeRldpNLzF+OJnqwBGjPTLHEumC8ew=
+  expiration-ms: 3600000
